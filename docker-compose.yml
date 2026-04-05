@@ -1,0 +1,32 @@
+# IELTS Prep Nepal — run the full Next.js app with Docker Compose.
+#
+# Usage:
+#   docker compose up --build
+#   Open http://localhost:3000
+#
+# Production: set NEXT_PUBLIC_SITE_URL to your public URL (e.g. https://ieltsprepnepal.com).
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      # Canonical URL for metadata, OG, sitemap (override in deployment)
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "wget",
+          "-qO-",
+          "http://127.0.0.1:3000/",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s

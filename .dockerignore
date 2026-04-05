@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# next.js
+.next
+out
+
+# git / IDE
+.git
+.gitignore
+.cursor
+*.md
+!README.md
+
+# env (inject via compose instead)
+.env
+.env.*
+!.env.example
+
+# misc
+Dockerfile*
+docker-compose*.yml
+.husky
+coverage
+.turbo
