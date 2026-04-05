@@ -16,7 +16,7 @@ export function Hero() {
             id="hero-heading"
             className="mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
           >
-            Best IELTS Preparation in Nepal
+            Get Your Target Band Score with AI-Powered Instant Feedback.
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-slate-600 sm:text-xl">
             Build real exam skills with structured IELTS classes, weekly mock tests,
