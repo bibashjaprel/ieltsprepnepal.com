@@ -42,7 +42,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={courseListJsonLd(preview)} />
-      <PromoBanner />
+      {/* <PromoBanner /> */}
       <Hero />
       <FeaturesSection />
       <MockTestsSection />

@@ -54,9 +54,9 @@ export default function ContactPage() {
             <Card>
               <h2 className="text-lg font-semibold text-slate-900">Visit &amp; hours</h2>
               <p className="mt-3 text-sm leading-relaxed text-slate-700">
-                <strong className="text-slate-900">Kathmandu studio (example):</strong>
+                <strong className="text-slate-900">Jawalakhel, Lalitpur:</strong>
                 <br />
-                Thamel / Lazimpat area — exact pin shared after booking.
+                Kumaripati, Lalitpur.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-slate-700">
                 <strong className="text-slate-900">Hours:</strong> Sun–Fri, 10:00–18:00 NPT
